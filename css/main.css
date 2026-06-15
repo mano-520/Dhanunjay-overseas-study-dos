@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================
+   DESIGN TOKENS (CSS VARIABLES)
+   ========================================== */
+:root {
+  /* Color Palette */
+  --color-navy-deep: #031B33;
+  --color-navy-dark: #0A2E5C;
+  --color-navy-medium: #113F77;
+  --color-navy-light: #1A5495;
+  --color-navy-soft: #EEF4FA;
+  
+  --color-gold-dark: #8C6A1B;
+  --color-gold-base: #C5A059;
+  --color-gold-light: #E8D3A7;
+  --color-gold-bright: #D4AF37;
+  --color-gold-pale: #FDFBF3;
+  
+  --color-accent-blue: #00A4E4;
+  --color-accent-blue-hover: #0085C0;
+  --color-accent-green: #10B981;
+  --color-accent-red: #EF4444;
+  
+  --color-text-dark: #1E293B;
+  --color-text-muted: #64748B;
+  --color-text-light: #94A3B8;
+  --color-bg-main: #FAFBFC;
+  --color-bg-card: #FFFFFF;
+  --color-border: #E2E8F0;
+
+  /* Gradients */
+  --grad-navy: linear-gradient(135deg, var(--color-navy-deep) 0%, var(--color-navy-dark) 50%, var(--color-navy-medium) 100%);
+  --grad-gold: linear-gradient(135deg, var(--color-gold-dark) 0%, var(--color-gold-base) 45%, var(--color-gold-light) 65%, var(--color-gold-base) 80%, var(--color-gold-dark) 100%);
+  --grad-gold-soft: linear-gradient(135deg, var(--color-gold-pale) 0%, #FFFFFF 100%);
+  --grad-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.7) 100%);
+  --grad-navy-overlay: linear-gradient(to bottom, rgba(3, 27, 51, 0.85) 0%, rgba(10, 46, 92, 0.9) 100%);
+
+  /* Typography */
+  --font-brand: 'Cinzel', serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-sub: 'Montserrat', sans-serif;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(3, 27, 51, 0.05), 0 1px 2px rgba(3, 27, 51, 0.03);
+  --shadow-md: 0 4px 6px -1px rgba(3, 27, 51, 0.08), 0 2px 4px -1px rgba(3, 27, 51, 0.04);
+  --shadow-lg: 0 10px 15px -3px rgba(3, 27, 51, 0.1), 0 4px 6px -2px rgba(3, 27, 51, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(3, 27, 51, 0.15), 0 10px 10px -5px rgba(3, 27, 51, 0.08);
+  --shadow-gold: 0 8px 20px rgba(197, 160, 89, 0.25);
+  --shadow-navy: 0 8px 25px rgba(3, 27, 51, 0.2);
+
+  /* Layout & Animation properties */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ==========================================
+   GLOBAL RESET
+   ========================================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg-main);
+  color: var(--color-text-dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: var(--transition-fast);
+}
+
+img, svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  border: none;
+  background: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+/* ==========================================
+   TYPOGRAPHY UTILITIES
+   ========================================== */
+.font-brand { font-family: var(--font-brand); }
+.font-sub { font-family: var(--font-sub); }
+.text-gold {
+  background: var(--grad-gold);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: var(--color-gold-base);
+}
+.text-navy { color: var(--color-navy-deep); }
+.text-center { text-align: center; }
+
+/* ==========================================
+   GLOBAL ANIMATIONS
+   ========================================== */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes float-plane {
+  0% { transform: translate(0, 0) rotate(0deg); }
+  25% { transform: translate(5px, -5px) rotate(1deg); }
+  50% { transform: translate(10px, 0) rotate(0deg); }
+  75% { transform: translate(5px, 5px) rotate(-1deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-plane {
+  animation: float-plane 6s ease-in-out infinite;
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }
+.delay-400 { animation-delay: 400ms; }
+
+/* Gold separator styling */
+.gold-separator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 1.5rem 0;
+  gap: 1rem;
+}
+.gold-separator::before, .gold-separator::after {
+  content: '';
+  height: 1px;
+  width: 80px;
+  background: var(--grad-gold);
+}
+.gold-separator .diamond {
+  width: 10px;
+  height: 10px;
+  background: var(--grad-gold);
+  transform: rotate(45deg);
+}
