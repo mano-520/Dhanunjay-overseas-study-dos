@@ -1,0 +1,14 @@
+{
+  "name": "dhanunjay-overseas-website",
+  "version": "1.0.0",
+  "description": "Premium website for Dhanunjay Overseas Study Abroad Consultancy",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

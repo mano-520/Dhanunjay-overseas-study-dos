@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services | Dhanunjay Overseas</title>
+  <meta name="description" content="Explore end-to-end study abroad services: career counselling, university shortlisting, application filing, visa assistance, pre-departure briefs, and accommodation setup.">
+  
+  <!-- FontAwesome CDN for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CSS Files -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  
+  <style>
+    /* Service timeline styles */
+    .timeline {
+      position: relative;
+      max-width: 900px;
+      margin: 4rem auto;
+      padding: 0 1rem;
+    }
+    
+    .timeline::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 2px;
+      height: 100%;
+      background: var(--color-border);
+    }
+    
+    .timeline-item {
+      margin-bottom: 4rem;
+      position: relative;
+      width: 50%;
+      padding: 0 2.5rem;
+    }
+    
+    .timeline-item:nth-child(odd) {
+      left: 0;
+      text-align: right;
+    }
+    
+    .timeline-item:nth-child(even) {
+      left: 50%;
+      text-align: left;
+    }
+    
+    .timeline-item::after {
+      content: '';
+      position: absolute;
+      top: 5px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      border: 4px solid var(--color-gold-base);
+      z-index: 5;
+    }
+    
+    .timeline-item:nth-child(odd)::after {
+      right: -10px;
+    }
+    
+    .timeline-item:nth-child(even)::after {
+      left: -10px;
+    }
+    
+    .timeline-card {
+      background: #FFFFFF;
+      padding: 2rem;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--color-border);
+      transition: var(--transition-smooth);
+    }
+    
+    .timeline-card:hover {
+      border-color: var(--color-gold-base);
+      box-shadow: var(--shadow-lg);
+    }
+    
+    .timeline-number {
+      font-family: var(--font-brand);
+      font-size: 1.5rem;
+      color: var(--color-gold-base);
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    
+    .timeline-card h3 {
+      font-family: var(--font-sub);
+      font-size: 1.25rem;
+      color: var(--color-navy-deep);
+      margin-bottom: 0.75rem;
+    }
+    
+    .timeline-card p {
+      font-size: 0.95rem;
+      color: var(--color-text-muted);
+      line-height: 1.6;
+    }
+    
+    .timeline-icon {
+      font-size: 2rem;
+      color: var(--color-navy-light);
+      margin-bottom: 1rem;
+    }
+    
+    @media (max-width: 768px) {
+      .timeline::before {
+        left: 20px;
+      }
+      
+      .timeline-item {
+        width: 100%;
+        left: 0 !important;
+        text-align: left !important;
+        padding-left: 3rem;
+        padding-right: 0;
+        margin-bottom: 3rem;
+      }
+      
+      .timeline-item::after {
+        left: 10px !important;
+      }
+    }
+    
+    /* Document checklist boxes */
+    .checklist-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    
+    @media (max-width: 768px) {
+      .checklist-container {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    .checklist-box {
+      background: #FFFFFF;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--color-border);
+      padding: 2.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+    
+    .checklist-box h3 {
+      font-family: var(--font-sub);
+      font-size: 1.25rem;
+      color: var(--color-navy-deep);
+      margin-bottom: 1.5rem;
+      border-bottom: 2px solid var(--color-gold-base);
+      padding-bottom: 0.75rem;
+    }
+    
+    .checklist-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    
+    .checklist-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.95rem;
+      color: var(--color-text-dark);
+    }
+    
+    .checklist-list li i {
+      color: var(--color-accent-green);
+      margin-top: 3px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header id="main-header">
+    <div class="container navbar">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/logo.svg" alt="Dhanunjay Overseas Logo" style="height: 100%; width: auto;">
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="mbbs.html" class="nav-link">Study MBBS</a>
+        <a href="services.html" class="nav-link active">Services</a>
+        <a href="destinations.html" class="nav-link">Destinations</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <a href="#consultation-form-section" class="btn btn-secondary btn-sm">Free Consultation</a>
+      </div>
+      
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO HEADER
+       ========================================== -->
+  <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=1920&auto=format&fit=crop');">
+    <div class="container">
+      <div class="hero-content animate-fade-in-up">
+        <div class="hero-subtitle">Comprehensive Support Systems</div>
+        <h1 class="hero-title">
+          OUR CONSULTANCY
+          <span class="text-gold">SERVICES</span>
+        </h1>
+        <p class="hero-desc">
+          We handle the tedious administration, legal documentation, and college communication so you can focus entirely on your academic preparations.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       TIMELINE PROCESS CHART
+       ========================================== -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="font-brand text-navy" style="font-size: 2.5rem;">OUR SUCCESS PROCESS TIMELINE</h2>
+        <div class="gold-separator"><span class="diamond"></span></div>
+        <p style="color: var(--color-text-muted); max-width: 600px; margin: 0 auto;">
+          From your initial consultation to landing at your international terminal, we guide you at every single milestone.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <!-- Step 1 -->
+        <div class="timeline-item">
+          <div class="timeline-card">
+            <div class="timeline-number">01</div>
+            <div class="timeline-icon"><i class="fa-solid fa-comments"></i></div>
+            <h3>Career Counselling</h3>
+            <p>
+              We assess your academic profiles, aptitude, financial ranges, and career goals to outline the most suitable international programs.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="timeline-item">
+          <div class="timeline-card">
+            <div class="timeline-number">02</div>
+            <div class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h3>University & Course Selection</h3>
+            <p>
+              We prepare a curated shortlist of matching universities and courses that meet your needs, ensuring high acceptance rates.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="timeline-item">
+          <div class="timeline-card">
+            <div class="timeline-number">03</div>
+            <div class="timeline-icon"><i class="fa-solid fa-file-invoice"></i></div>
+            <h3>Application Filing & SOP Guidance</h3>
+            <p>
+              Our writing mentors help draft and review your Statement of Purpose (SOP), Letters of Recommendation (LORs), and resumes to ensure a stellar profile submission.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="timeline-item">
+          <div class="timeline-card">
+            <div class="timeline-number">04</div>
+            <div class="timeline-icon"><i class="fa-solid fa-award"></i></div>
+            <h3>Scholarship Coordination</h3>
+            <p>
+              We coordinate academic applications with matching institutional bursaries and external grants to secure the maximum funding possible.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="timeline-item">
+          <div class="timeline-card">
+            <div class="timeline-number">05</div>
+            <div class="timeline-icon"><i class="fa-solid fa-passport"></i></div>
+            <h3>Visa Dossier Preparation</h3>
+            <p>
+              We assist with formatting financial statements, checking sponsorship files, preparing student visa forms, and organizing mock consulate interviews.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 6 -->
+        <div class="timeline-item">
+          <div class="timeline-card">
+            <div class="timeline-number">06</div>
+            <div class="timeline-icon"><i class="fa-solid fa-plane-departure"></i></div>
+            <h3>Pre-Departure Briefings</h3>
+            <p>
+              We conduct group interactive sessions covering airport procedures, international banking, SIM cards, local customs, and insurance frameworks.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 7 -->
+        <div class="timeline-item">
+          <div class="timeline-card">
+            <div class="timeline-number">07</div>
+            <div class="timeline-icon"><i class="fa-solid fa-bed"></i></div>
+            <h3>Accommodation Booking</h3>
+            <p>
+              We help you reserve comfortable, secure rooms in student residences, homestays, or private shared apartments near campus.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 8 -->
+        <div class="timeline-item">
+          <div class="timeline-card">
+            <div class="timeline-number">08</div>
+            <div class="timeline-icon"><i class="fa-solid fa-handshake"></i></div>
+            <h3>Post-Arrival Integrations</h3>
+            <p>
+              Our local student coordinators assist you at the landing terminal, coordinating airport pickup, hostel check-in, and local authority registration support.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DOCUMENTATION CHECKLISTS
+       ========================================== -->
+  <section class="section-padding" style="background-color: var(--color-bg-main);">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="font-brand text-navy" style="font-size: 2.3rem;">STANDARD DOCUMENTATION CHECKLISTS</h2>
+        <div class="gold-separator"><span class="diamond"></span></div>
+        <p style="color: var(--color-text-muted);">
+          Gathering these core files early ensures a smooth, fast university response.
+        </p>
+      </div>
+
+      <div class="checklist-container">
+        <!-- Admission Checklist -->
+        <div class="checklist-box">
+          <h3>For University Admissions</h3>
+          <ul class="checklist-list">
+            <li><i class="fa-solid fa-square-check"></i> Class 10 & Class 12 Academic Mark Sheets</li>
+            <li><i class="fa-solid fa-square-check"></i> Undergraduate Degree Transcript (For Masters)</li>
+            <li><i class="fa-solid fa-square-check"></i> Valid Passport (First and Last page copies)</li>
+            <li><i class="fa-solid fa-square-check"></i> IELTS / TOEFL / PTE score reports (If applicable)</li>
+            <li><i class="fa-solid fa-square-check"></i> Statement of Purpose (SOP) & Resume</li>
+            <li><i class="fa-solid fa-square-check"></i> Two Letters of Recommendation (LORs)</li>
+          </ul>
+        </div>
+
+        <!-- Visa Checklist -->
+        <div class="checklist-box">
+          <h3>For Student Visa Filing</h3>
+          <ul class="checklist-list">
+            <li><i class="fa-solid fa-square-check"></i> Official Admission / Offer Letter (with CoE/I-20/CAS)</li>
+            <li><i class="fa-solid fa-square-check"></i> Fee Payment Receipt from the University</li>
+            <li><i class="fa-solid fa-square-check"></i> Financial Proofs (Bank statements, Loan letters)</li>
+            <li><i class="fa-solid fa-square-check"></i> Income Tax Returns (ITRs) of sponsor</li>
+            <li><i class="fa-solid fa-square-check"></i> Academic Certificates & Test Scores</li>
+            <li><i class="fa-solid fa-square-check"></i> Medical Exam Certificate (If required by country)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer>
+    <div class="container footer-top grid grid-4">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">
+          <img src="assets/logo.svg" alt="Dhanunjay Overseas Logo" style="height: 100%; width: auto;">
+        </a>
+        <p>
+          We guide ambitious students on their path to global education success. From admissions to visa processing, your aspirations are our highest commitment.
+        </p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Destinations</h4>
+        <div class="footer-links">
+          <a href="destinations.html#usa">Study in USA</a>
+          <a href="destinations.html#canada">Study in Canada</a>
+          <a href="destinations.html#uk">Study in UK</a>
+          <a href="destinations.html#australia">Study in Australia</a>
+          <a href="destinations.html#germany">Study in Germany</a>
+          <a href="mbbs.html">Study MBBS Abroad</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <div class="footer-links">
+          <a href="services.html#counselling">Career Counselling</a>
+          <a href="services.html#selection">University Search</a>
+          <a href="services.html#admissions">Admissions Support</a>
+          <a href="services.html#visa">Visa Documentation</a>
+          <a href="services.html#accommodation">Accommodation Help</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <span>
+            <strong>Hotline:</strong><br>
+            <a href="tel:+917901234446" style="color: var(--color-text-light);">+91 79012 34446</a>
+          </span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <span>
+            <strong>Email:</strong><br>
+            <a href="mailto:dhanunjayoverseas@gmail.com" style="color: var(--color-text-light);">dhanunjayoverseas@gmail.com</a>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div class="footer-bottom-flex">
+        <p>&copy; 2026 Dhanunjay Overseas Study Abroad Consultancy. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

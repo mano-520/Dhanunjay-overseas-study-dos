@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Destinations | Dhanunjay Overseas</title>
+  <meta name="description" content="Detailed guide on international study destinations: USA, Canada, UK, Australia, Germany, Ireland, and New Zealand. Admissions intakes, tuition costs, and post-study work rights.">
+  
+  <!-- FontAwesome CDN for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CSS Files -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  
+  <style>
+    /* Custom tabs details */
+    .dest-details-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    
+    @media (max-width: 991px) {
+      .dest-details-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+    }
+    
+    .dest-info-card {
+      background: #FFFFFF;
+      padding: 2.5rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--color-border);
+      box-shadow: var(--shadow-sm);
+    }
+    
+    .dest-info-card h3 {
+      font-family: var(--font-brand);
+      font-size: 2rem;
+      color: var(--color-navy-deep);
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    
+    .dest-info-card h3 img {
+      width: 40px;
+      height: auto;
+      border-radius: 4px;
+      border: 1px solid var(--color-border);
+    }
+    
+    .dest-info-card .tagline {
+      color: var(--color-gold-dark);
+      font-family: var(--font-sub);
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+      margin-bottom: 2rem;
+      text-transform: uppercase;
+    }
+    
+    .stats-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 2rem;
+    }
+    
+    .stats-table td {
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--color-border);
+      font-size: 0.95rem;
+    }
+    
+    .stats-table td:first-child {
+      font-weight: 700;
+      color: var(--color-navy-deep);
+      width: 40%;
+    }
+    
+    .stats-table td:last-child {
+      color: var(--color-text-muted);
+    }
+    
+    .dest-section-title {
+      font-family: var(--font-sub);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--color-navy-deep);
+      margin: 1.5rem 0 1rem;
+      border-left: 4px solid var(--color-gold-base);
+      padding-left: 0.75rem;
+    }
+    
+    .dest-bullet-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    .dest-bullet-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      font-size: 0.95rem;
+      color: var(--color-text-dark);
+    }
+    
+    .dest-bullet-list li i {
+      color: var(--color-gold-base);
+      margin-top: 5px;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header id="main-header">
+    <div class="container navbar">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/logo.svg" alt="Dhanunjay Overseas Logo" style="height: 100%; width: auto;">
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="mbbs.html" class="nav-link">Study MBBS</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="destinations.html" class="nav-link active">Destinations</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <a href="#consultation-form-section" class="btn btn-secondary btn-sm">Free Consultation</a>
+      </div>
+      
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO HEADER
+       ========================================== -->
+  <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1920&auto=format&fit=crop');">
+    <div class="container">
+      <div class="hero-content animate-fade-in-up">
+        <div class="hero-subtitle">World-Class Education Hubs</div>
+        <h1 class="hero-title">
+          GLOBAL STUDY
+          <span class="text-gold">DESTINATIONS</span>
+        </h1>
+        <p class="hero-desc">
+          Compare the admission requirements, fee structures, part-time working rights, and post-study settlement paths for top international markets.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       INTERACTIVE COUNTRY TABS
+       ========================================== -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="font-brand text-navy" style="font-size: 2.5rem;">CHOOSE YOUR PATHWAY</h2>
+        <div class="gold-separator"><span class="diamond"></span></div>
+        <p style="color: var(--color-text-muted); max-width: 600px; margin: 0 auto; margin-bottom: 2rem;">
+          Select a destination country tab below to view detailed requirements, academic intakes, and financial profiles.
+        </p>
+      </div>
+
+      <div class="tabs-wrapper">
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-tab="usa">USA</button>
+          <button class="tab-btn" data-tab="canada">Canada</button>
+          <button class="tab-btn" data-tab="uk">United Kingdom</button>
+          <button class="tab-btn" data-tab="australia">Australia</button>
+          <button class="tab-btn" data-tab="germany">Germany</button>
+          <button class="tab-btn" data-tab="ireland">Ireland</button>
+          <button class="tab-btn" data-tab="nz">New Zealand</button>
+        </div>
+
+        <!-- USA TAB -->
+        <div class="tab-content active" id="usa">
+          <div class="dest-details-grid">
+            <div class="dest-info-card">
+              <h3><img src="https://flagcdn.com/us.svg" alt="USA Flag"> UNITED STATES OF AMERICA</h3>
+              <div class="tagline">The Global Leader in High-Tech & Research</div>
+              
+              <table class="stats-table">
+                <tr>
+                  <td>Primary Intakes</td>
+                  <td>Fall (August/September), Spring (January), Summer (May)</td>
+                </tr>
+                <tr>
+                  <td>Average Tuition Fees</td>
+                  <td>Undergraduate: $20,000 - $45,000 / yr | Postgraduate: $22,000 - $50,000 / yr</td>
+                </tr>
+                <tr>
+                  <td>Post-Study Work (OPT)</td>
+                  <td>12 Months standard, extended by 24 months for STEM disciplines (3 years total)</td>
+                </tr>
+                <tr>
+                  <td>Part-Time Work Limit</td>
+                  <td>20 Hours per week on-campus during sessions, 40 hours during vacations</td>
+                </tr>
+              </table>
+
+              <div class="dest-section-title">Academic Requirements</div>
+              <ul class="dest-bullet-list">
+                <li><i class="fa-solid fa-chevron-right"></i> Undergraduate: Minimum 60-70% in Class 12. SAT/ACT might be required for competitive universities.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> Postgraduate: Minimum 3.0 GPA / 60% in Bachelor's. GRE/GMAT recommended for elite colleges.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> English Language: IELTS: 6.0 - 6.5 minimum | TOEFL: 80+ | PTE: 55+</li>
+              </ul>
+
+              <div class="dest-section-title">Why Study in USA?</div>
+              <ul class="dest-bullet-list">
+                <li><i class="fa-solid fa-chevron-right"></i> High concentration of globally top-100 ranked universities (Ivy League, MIT, Stanford, etc.).</li>
+                <li><i class="fa-solid fa-chevron-right"></i> Extreme flexibility in choosing majors and swapping courses.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> STEM degree extension grants 3 full years of work authorization in the USA.</li>
+              </ul>
+            </div>
+            
+            <div style="display: flex; flex-direction: column; gap: 2rem;">
+              <div class="card" style="padding: 2rem; background: var(--color-navy-deep); color: #FFFFFF;">
+                <h4 class="font-sub" style="color: var(--color-gold-base); font-size: 1.15rem; margin-bottom: 1rem;">ESTIMATED LIVING COST</h4>
+                <p style="font-size: 2.2rem; font-weight: 700; margin-bottom: 0.5rem;">$10,000 - $18,000</p>
+                <p style="color: var(--color-text-light); font-size: 0.9rem; line-height: 1.5;">Per calendar year. Varies heavily according to city density and shared room options.</p>
+              </div>
+              <div class="card" style="padding: 2rem;">
+                <h4 class="font-sub" style="color: var(--color-navy-deep); font-size: 1.1rem; margin-bottom: 1rem; border-bottom: 2px solid var(--color-gold-base); padding-bottom: 0.5rem;">TOP UNIVERSITIES</h4>
+                <ul class="why-info" style="font-size: 0.9rem; display: flex; flex-direction: column; gap: 0.5rem; list-style: none;">
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> Boston University</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> University of Southern California</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> Arizona State University</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> NYU</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CANADA TAB -->
+        <div class="tab-content" id="canada">
+          <div class="dest-details-grid">
+            <div class="dest-info-card">
+              <h3><img src="https://flagcdn.com/ca.svg" alt="Canada Flag"> CANADA</h3>
+              <div class="tagline">Premium Lifestyle & Transparent PR Pathways</div>
+              
+              <table class="stats-table">
+                <tr>
+                  <td>Primary Intakes</td>
+                  <td>Fall (September), Winter (January), Spring (May)</td>
+                </tr>
+                <tr>
+                  <td>Average Tuition Fees</td>
+                  <td>Undergraduate: C$15,000 - C$32,000 / yr | Postgraduate: C$17,000 - C$38,000 / yr</td>
+                </tr>
+                <tr>
+                  <td>Post-Study Work (PGWP)</td>
+                  <td>Up to 3 Years depending on course length (1-yr course = 1-yr PGWP, 2-yr course = 3-yr PGWP)</td>
+                </tr>
+                <tr>
+                  <td>Part-Time Work Limit</td>
+                  <td>20 Hours per week off-campus during academic terms</td>
+                </tr>
+              </table>
+
+              <div class="dest-section-title">Academic Requirements</div>
+              <ul class="dest-bullet-list">
+                <li><i class="fa-solid fa-chevron-right"></i> Undergraduate: Minimum 60-65% in Class 12. Math might be required for commerce/science majors.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> Postgraduate: Minimum 60-65% (4-year Bachelor's degree or 3-year with evaluation).</li>
+                <li><i class="fa-solid fa-chevron-right"></i> English Language: IELTS: 6.5 (no band below 6.0) is standard for SDS stream.</li>
+              </ul>
+
+              <div class="dest-section-title">Why Study in Canada?</div>
+              <ul class="dest-bullet-list">
+                <li><i class="fa-solid fa-chevron-right"></i> Safe, multicultural society welcoming of international students.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> Post-Graduation Work Permit (PGWP) provides excellent pathway to Express Entry PR.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> High quality education at lower cost structures compared to USA/UK.</li>
+              </ul>
+            </div>
+            
+            <div style="display: flex; flex-direction: column; gap: 2rem;">
+              <div class="card" style="padding: 2rem; background: var(--color-navy-deep); color: #FFFFFF;">
+                <h4 class="font-sub" style="color: var(--color-gold-base); font-size: 1.15rem; margin-bottom: 1rem;">ESTIMATED LIVING COST</h4>
+                <p style="font-size: 2.2rem; font-weight: 700; margin-bottom: 0.5rem;">C$12,000 - C$20,000</p>
+                <p style="color: var(--color-text-light); font-size: 0.9rem; line-height: 1.5;">Per year. Includes mandatory GIC (Guaranteed Investment Certificate) limits.</p>
+              </div>
+              <div class="card" style="padding: 2rem;">
+                <h4 class="font-sub" style="color: var(--color-navy-deep); font-size: 1.1rem; margin-bottom: 1rem; border-bottom: 2px solid var(--color-gold-base); padding-bottom: 0.5rem;">TOP UNIVERSITIES</h4>
+                <ul class="why-info" style="font-size: 0.9rem; display: flex; flex-direction: column; gap: 0.5rem; list-style: none;">
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> University of Toronto</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> McGill University</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> University of British Columbia</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> York University</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- UK TAB -->
+        <div class="tab-content" id="uk">
+          <div class="dest-details-grid">
+            <div class="dest-info-card">
+              <h3><img src="https://flagcdn.com/gb.svg" alt="UK Flag"> UNITED KINGDOM</h3>
+              <div class="tagline">Historic Academic Heritage & Short Duration Programs</div>
+              
+              <table class="stats-table">
+                <tr>
+                  <td>Primary Intakes</td>
+                  <td>September/October, January/February</td>
+                </tr>
+                <tr>
+                  <td>Average Tuition Fees</td>
+                  <td>Undergraduate: £12,000 - £26,000 / yr | Postgraduate: £13,000 - £30,000 / yr</td>
+                </tr>
+                <tr>
+                  <td>Post-Study Work (Graduate Visa)</td>
+                  <td>2 Years for Bachelors & Masters graduates, 3 years for PhD holders</td>
+                </tr>
+                <tr>
+                  <td>Part-Time Work Limit</td>
+                  <td>20 Hours per week during term-time, full-time during holidays</td>
+                </tr>
+              </table>
+
+              <div class="dest-section-title">Academic Requirements</div>
+              <ul class="dest-bullet-list">
+                <li><i class="fa-solid fa-chevron-right"></i> Undergraduate: Minimum 60-65% in Class 12.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> Postgraduate: Minimum 55-60% in a 3-year Bachelor's degree.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> English Language: IELTS: 6.0 - 6.5. IELTS waivers are possible if Class 12 English score is above 70-80%.</li>
+              </ul>
+
+              <div class="dest-section-title">Why Study in UK?</div>
+              <ul class="dest-bullet-list">
+                <li><i class="fa-solid fa-chevron-right"></i> Fast-track programs: 3-year Bachelors and 1-year Masters save tuition fees and accommodation costs.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> Graduate route visa allows students to work/seek jobs for 2 years post-graduation.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> Academic qualifications are recognized by governments and employers worldwide.</li>
+              </ul>
+            </div>
+            
+            <div style="display: flex; flex-direction: column; gap: 2rem;">
+              <div class="card" style="padding: 2rem; background: var(--color-navy-deep); color: #FFFFFF;">
+                <h4 class="font-sub" style="color: var(--color-gold-base); font-size: 1.15rem; margin-bottom: 1rem;">ESTIMATED LIVING COST</h4>
+                <p style="font-size: 2.2rem; font-weight: 700; margin-bottom: 0.5rem;">£9,200 - £12,500</p>
+                <p style="color: var(--color-text-light); font-size: 0.9rem; line-height: 1.5;">Per year. Higher in London (approx. £13,500/yr) compared to other areas.</p>
+              </div>
+              <div class="card" style="padding: 2rem;">
+                <h4 class="font-sub" style="color: var(--color-navy-deep); font-size: 1.1rem; margin-bottom: 1rem; border-bottom: 2px solid var(--color-gold-base); padding-bottom: 0.5rem;">TOP UNIVERSITIES</h4>
+                <ul class="why-info" style="font-size: 0.9rem; display: flex; flex-direction: column; gap: 0.5rem; list-style: none;">
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> University of Birmingham</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> University of Leeds</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> Coventry University</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> Cardiff University</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AUSTRALIA TAB -->
+        <div class="tab-content" id="australia">
+          <div class="dest-details-grid">
+            <div class="dest-info-card">
+              <h3><img src="https://flagcdn.com/au.svg" alt="Australia Flag"> AUSTRALIA</h3>
+              <div class="tagline">Premium Innovation & Sun-Drenched Tech Hubs</div>
+              
+              <table class="stats-table">
+                <tr>
+                  <td>Primary Intakes</td>
+                  <td>Semester 1 (February/March), Semester 2 (July/August)</td>
+                </tr>
+                <tr>
+                  <td>Average Tuition Fees</td>
+                  <td>Undergraduate: A$22,000 - A$38,000 / yr | Postgraduate: A$24,000 - A$42,000 / yr</td>
+                </tr>
+                <tr>
+                  <td>Post-Study Work Visa</td>
+                  <td>2 to 4 Years (depending on qualifications and regional study locations)</td>
+                </tr>
+                <tr>
+                  <td>Part-Time Work Limit</td>
+                  <td>48 Hours per fortnight during classes</td>
+                </tr>
+              </table>
+
+              <div class="dest-section-title">Academic Requirements</div>
+              <ul class="dest-bullet-list">
+                <li><i class="fa-solid fa-chevron-right"></i> Undergraduate: Minimum 65% in Class 12.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> Postgraduate: Minimum 55-60% in a recognized Bachelor's.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> English Language: IELTS: 6.0 - 6.5 | TOEFL: 79+ | PTE: 58+</li>
+              </ul>
+
+              <div class="dest-section-title">Why Study in Australia?</div>
+              <ul class="dest-bullet-list">
+                <li><i class="fa-solid fa-chevron-right"></i> High standard of living with excellent weather and outdoor cultures.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> 7 universities rank in the global top 100 list.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> Regional study locations grant an extra 1-2 years of post-study working visas.</li>
+              </ul>
+            </div>
+            
+            <div style="display: flex; flex-direction: column; gap: 2rem;">
+              <div class="card" style="padding: 2rem; background: var(--color-navy-deep); color: #FFFFFF;">
+                <h4 class="font-sub" style="color: var(--color-gold-base); font-size: 1.15rem; margin-bottom: 1rem;">ESTIMATED LIVING COST</h4>
+                <p style="font-size: 2.2rem; font-weight: 700; margin-bottom: 0.5rem;">A$20,000 - A$25,000</p>
+                <p style="color: var(--color-text-light); font-size: 0.9rem; line-height: 1.5;">Per year. Aligns with standard Australian government student financial requirements.</p>
+              </div>
+              <div class="card" style="padding: 2rem;">
+                <h4 class="font-sub" style="color: var(--color-navy-deep); font-size: 1.1rem; margin-bottom: 1rem; border-bottom: 2px solid var(--color-gold-base); padding-bottom: 0.5rem;">TOP UNIVERSITIES</h4>
+                <ul class="why-info" style="font-size: 0.9rem; display: flex; flex-direction: column; gap: 0.5rem; list-style: none;">
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> University of Melbourne</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> Monash University</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> Macquarie University</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> Deakin University</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- GERMANY TAB -->
+        <div class="tab-content" id="germany">
+          <div class="dest-details-grid">
+            <div class="dest-info-card">
+              <h3><img src="https://flagcdn.com/de.svg" alt="Germany Flag"> GERMANY</h3>
+              <div class="tagline">Elite Engineering & Tuition-Free Public Education</div>
+              
+              <table class="stats-table">
+                <tr>
+                  <td>Primary Intakes</td>
+                  <td>Winter (September/October), Summer (March/April)</td>
+                </tr>
+                <tr>
+                  <td>Average Tuition Fees</td>
+                  <td>Public Universities: €0 (Only administrative fee of €150-€350/sem) | Private: €9,000 - €15,000 / yr</td>
+                </tr>
+                <tr>
+                  <td>Post-Study Work Visa</td>
+                  <td>18-Month Job Seeking visa to find matching occupation post-degree</td>
+                </tr>
+                <tr>
+                  <td>Part-Time Work Limit</td>
+                  <td>120 full days or 240 half days per calendar year</td>
+                </tr>
+              </table>
+
+              <div class="dest-section-title">Academic Requirements</div>
+              <ul class="dest-bullet-list">
+                <li><i class="fa-solid fa-chevron-right"></i> Undergraduate: Direct admission requires 13 years of schooling (or 1 year of college in India / clearing Studienkolleg).</li>
+                <li><i class="fa-solid fa-chevron-right"></i> Postgraduate: High GPA in relevant Bachelor's degree. ECTS credits match is strictly evaluated.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> English Language: IELTS: 6.5 (minimum) or proof of English medium bachelor's (MoI) for some courses.</li>
+              </ul>
+
+              <div class="dest-section-title">Why Study in Germany?</div>
+              <ul class="dest-bullet-list">
+                <li><i class="fa-solid fa-chevron-right"></i> Free Tuition: Free world-class education at government universities.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> Powerhouse Economy: Highest GDP in Europe offering unmatched engineering & tech opportunities.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> English-taught Masters programs are highly abundant.</li>
+              </ul>
+            </div>
+            
+            <div style="display: flex; flex-direction: column; gap: 2rem;">
+              <div class="card" style="padding: 2rem; background: var(--color-navy-deep); color: #FFFFFF;">
+                <h4 class="font-sub" style="color: var(--color-gold-base); font-size: 1.15rem; margin-bottom: 1rem;">MANDATORY BLOCKED ACCOUNT</h4>
+                <p style="font-size: 2.2rem; font-weight: 700; margin-bottom: 0.5rem;">€11,208</p>
+                <p style="color: var(--color-text-light); font-size: 0.9rem; line-height: 1.5;">Required to show proof of living funds. Released in monthly installments of €934.</p>
+              </div>
+              <div class="card" style="padding: 2rem;">
+                <h4 class="font-sub" style="color: var(--color-navy-deep); font-size: 1.1rem; margin-bottom: 1rem; border-bottom: 2px solid var(--color-gold-base); padding-bottom: 0.5rem;">TOP UNIVERSITIES</h4>
+                <ul class="why-info" style="font-size: 0.9rem; display: flex; flex-direction: column; gap: 0.5rem; list-style: none;">
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> Technical University of Munich</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> RWTH Aachen University</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> TU Berlin</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> University of Stuttgart</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- IRELAND TAB -->
+        <div class="tab-content" id="ireland">
+          <div class="dest-details-grid">
+            <div class="dest-info-card">
+              <h3><img src="https://flagcdn.com/ie.svg" alt="Ireland Flag"> IRELAND</h3>
+              <div class="tagline">The Tech & Pharmaceutical Capital of Europe</div>
+              
+              <table class="stats-table">
+                <tr>
+                  <td>Primary Intakes</td>
+                  <td>September, January</td>
+                </tr>
+                <tr>
+                  <td>Average Tuition Fees</td>
+                  <td>€10,000 - €22,000 per year (varies by laboratory component)</td>
+                </tr>
+                <tr>
+                  <td>Post-Study Work Visa</td>
+                  <td>1 Year for Bachelors graduates, 2 Years for Masters graduates (Third-Level Scheme)</td>
+                </tr>
+                <tr>
+                  <td>Part-Time Work Limit</td>
+                  <td>20 Hours per week during sessions, 40 hours during vacations</td>
+                </tr>
+              </table>
+
+              <div class="dest-section-title">Academic Requirements</div>
+              <ul class="dest-bullet-list">
+                <li><i class="fa-solid fa-chevron-right"></i> Undergraduate: Minimum 60-65% in Class 12.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> Postgraduate: Minimum 60% in a 3-year or 4-year Bachelor's.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> English Language: IELTS: 6.5 (minimum) | TOEFL: 88+</li>
+              </ul>
+
+              <div class="dest-section-title">Why Study in Ireland?</div>
+              <ul class="dest-bullet-list">
+                <li><i class="fa-solid fa-chevron-right"></i> Sole primary English-speaking country remaining in the EU zone.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> Silicon Docks (Dublin) houses European HQ for Google, Meta, Intel, and Apple.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> High post-graduation employment rates in technical sectors.</li>
+              </ul>
+            </div>
+            
+            <div style="display: flex; flex-direction: column; gap: 2rem;">
+              <div class="card" style="padding: 2rem; background: var(--color-navy-deep); color: #FFFFFF;">
+                <h4 class="font-sub" style="color: var(--color-gold-base); font-size: 1.15rem; margin-bottom: 1rem;">ESTIMATED LIVING COST</h4>
+                <p style="font-size: 2.2rem; font-weight: 700; margin-bottom: 0.5rem;">€8,000 - €12,000</p>
+                <p style="color: var(--color-text-light); font-size: 0.9rem; line-height: 1.5;">Per year. Accommodations in Dublin can hold higher rental cost scales.</p>
+              </div>
+              <div class="card" style="padding: 2rem;">
+                <h4 class="font-sub" style="color: var(--color-navy-deep); font-size: 1.1rem; margin-bottom: 1rem; border-bottom: 2px solid var(--color-gold-base); padding-bottom: 0.5rem;">TOP UNIVERSITIES</h4>
+                <ul class="why-info" style="font-size: 0.9rem; display: flex; flex-direction: column; gap: 0.5rem; list-style: none;">
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> Trinity College Dublin</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> University College Dublin (UCD)</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> Dublin City University (DCU)</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> University of Galway</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- NEW ZEALAND TAB -->
+        <div class="tab-content" id="nz">
+          <div class="dest-details-grid">
+            <div class="dest-info-card">
+              <h3><img src="https://flagcdn.com/nz.svg" alt="New Zealand Flag"> NEW ZEALAND</h3>
+              <div class="tagline">Peaceful, Clean Living with Premium Education Systems</div>
+              
+              <table class="stats-table">
+                <tr>
+                  <td>Primary Intakes</td>
+                  <td>February, July (Some colleges offer April/September intakes)</td>
+                </tr>
+                <tr>
+                  <td>Average Tuition Fees</td>
+                  <td>NZ$20,000 - NZ$35,000 per year (higher for clinical fields)</td>
+                </tr>
+                <tr>
+                  <td>Post-Study Work Visa</td>
+                  <td>1 to 3 Years depending on qualification level (Level 7+ degrees get 3 years)</td>
+                </tr>
+                <tr>
+                  <td>Part-Time Work Limit</td>
+                  <td>20 Hours per week during sessions, full-time during holidays</td>
+                </tr>
+              </table>
+
+              <div class="dest-section-title">Academic Requirements</div>
+              <ul class="dest-bullet-list">
+                <li><i class="fa-solid fa-chevron-right"></i> Undergraduate: Minimum 60-65% in Class 12.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> Postgraduate: Minimum 55-60% in relevant Bachelor's.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> English Language: IELTS: 6.0 - 6.5 | TOEFL: 80+ | PTE: 58+</li>
+              </ul>
+
+              <div class="dest-section-title">Why Study in New Zealand?</div>
+              <ul class="dest-bullet-list">
+                <li><i class="fa-solid fa-chevron-right"></i> Ranked as one of the safest, most peaceful nations in the world.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> 100% of New Zealand's universities are ranked in the top 3% globally.</li>
+                <li><i class="fa-solid fa-chevron-right"></i> Open work permits and straightforward points-based immigration policies.</li>
+              </ul>
+            </div>
+            
+            <div style="display: flex; flex-direction: column; gap: 2rem;">
+              <div class="card" style="padding: 2rem; background: var(--color-navy-deep); color: #FFFFFF;">
+                <h4 class="font-sub" style="color: var(--color-gold-base); font-size: 1.15rem; margin-bottom: 1rem;">ESTIMATED LIVING COST</h4>
+                <p style="font-size: 2.2rem; font-weight: 700; margin-bottom: 0.5rem;">NZ$15,000 - NZ$20,000</p>
+                <p style="color: var(--color-text-light); font-size: 0.9rem; line-height: 1.5;">Per year. Governed by Immigration New Zealand (INZ) minimum declarations.</p>
+              </div>
+              <div class="card" style="padding: 2rem;">
+                <h4 class="font-sub" style="color: var(--color-navy-deep); font-size: 1.1rem; margin-bottom: 1rem; border-bottom: 2px solid var(--color-gold-base); padding-bottom: 0.5rem;">TOP UNIVERSITIES</h4>
+                <ul class="why-info" style="font-size: 0.9rem; display: flex; flex-direction: column; gap: 0.5rem; list-style: none;">
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> University of Auckland</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> University of Otago</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> Canterbury University</li>
+                  <li><i class="fa-solid fa-university text-gold" style="margin-right: 0.5rem;"></i> Massey University</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer>
+    <div class="container footer-top grid grid-4">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">
+          <img src="assets/logo.svg" alt="Dhanunjay Overseas Logo" style="height: 100%; width: auto;">
+        </a>
+        <p>
+          We guide ambitious students on their path to global education success. From admissions to visa processing, your aspirations are our highest commitment.
+        </p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Destinations</h4>
+        <div class="footer-links">
+          <a href="destinations.html#usa">Study in USA</a>
+          <a href="destinations.html#canada">Study in Canada</a>
+          <a href="destinations.html#uk">Study in UK</a>
+          <a href="destinations.html#australia">Study in Australia</a>
+          <a href="destinations.html#germany">Study in Germany</a>
+          <a href="mbbs.html">Study MBBS Abroad</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <div class="footer-links">
+          <a href="services.html#counselling">Career Counselling</a>
+          <a href="services.html#selection">University Search</a>
+          <a href="services.html#admissions">Admissions Support</a>
+          <a href="services.html#visa">Visa Documentation</a>
+          <a href="services.html#accommodation">Accommodation Help</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <span>
+            <strong>Hotline:</strong><br>
+            <a href="tel:+917901234446" style="color: var(--color-text-light);">+91 79012 34446</a>
+          </span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <span>
+            <strong>Email:</strong><br>
+            <a href="mailto:dhanunjayoverseas@gmail.com" style="color: var(--color-text-light);">dhanunjayoverseas@gmail.com</a>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div class="footer-bottom-flex">
+        <p>&copy; 2026 Dhanunjay Overseas Study Abroad Consultancy. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
